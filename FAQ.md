@@ -1,7 +1,7 @@
 # FAQ
 
 ## Q: I can't set the server's game port on the command-line using `-Port=` using steam, what am I doing wrong?
-A: It seems to be an oversight from Epic Games in their Steam implementation, here's the Diff with a fix, assuming you compile the Engine by yourself:
+A: It seems to be an oversight from Epic Games in their Steam implementation (also see [this PR](https://github.com/EpicGames/UnrealEngine/pull/2391)), here's the Diff with a fix, assuming you compile the Engine by yourself:
 ```diff
 30c28393a78ec51871f2c9e39677d8ac45d1d3a8
  .../OnlineSubsystemSteam/Private/OnlineSubsystemSteam.cpp      | 10 +++++++++-
